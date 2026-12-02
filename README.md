@@ -23,18 +23,6 @@ A prototype backend mindmap and simulation engine for Formula 1 teams. This appl
 * Ensure you have the matching runtime SDK installed (e.g., JDK, Node, or Python) depending on your project configuration.
 * IntelliJ IDEA updated to the latest stable version.
 
-### Setup Instructions
-1. **Clone the Repository**
-   ```bash
-   git clone https://github.com/Amol-Satsangi1266/F1driversApp.git
-   ```
-2. **Open in IntelliJ IDEA**
-    * Launch IntelliJ IDEA.
-    * Select **File > Open** and select the cloned project root folder.
-    * Allow the IDE to sync and download all necessary project dependencies.
-3. **Run the Application**
-    * Locate the main entry point file in your project directory.
-    * Click the green **Run** arrow next to the main method or run script.
 
 ## Core API Endpoints
 
